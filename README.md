@@ -1,7 +1,9 @@
 # PAC3_Manovich_Reloaded
 
 Celma Santamaria Rodon
+
 Cultura Digital - Aula 1
+
 UOC, 2026
 
 ## Cas d'hibridació 1. Canva
